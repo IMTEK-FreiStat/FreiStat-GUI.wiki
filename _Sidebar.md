@@ -2,8 +2,9 @@
 
 ## Setup your FreiStat GUI
 ### 1. [[Installation|Installation]]
-### 2. [[Interface Overview|Interface Overview]]
-### 3. [[Preferences|Preferences]]
+### 2. [[Start the GUI|Start the GUI]]
+### 3. [[Interface Overview|Interface Overview]]
+### 4. [[Preferences|Preferences]]
 
 ## General
 ### - [[Templates|Templates]]
